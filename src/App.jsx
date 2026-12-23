@@ -1,6 +1,8 @@
 import './App.css'
 import Header from './components/Header'
-import StudentCard from './components/StudentsCard';
+import StudentList from './components/StudentList';
+import { useState } from 'react';
+
 const initialStudents = [
   {
     name : "Samuel Alemu",
@@ -21,14 +23,14 @@ const initialStudents = [
     id : "Ugr/36752/17",
     email: "lina@gmail.com",
     course: "Javascript",
-    avatar : "https://i.pravatar.cc/150?img=3"
+    avatar : "https://i.pravatar.cc/150?img=4"
   }, 
   {
     name : "Natan Shiferaw",
     id : "Ugr/38765/15",
     email: "natishiferaw@gmail.com",
     course: "Typescript",
-    avatar : "https://i.pravatar.cc/150?img=4"
+    avatar : "https://i.pravatar.cc/150?img=7"
   }, 
   {
     name : "Hermela Dereje",
@@ -39,10 +41,11 @@ const initialStudents = [
   }
 ]
 function App() {
+  const [students ,setStudents] = useState (initialStudents);
   return (
     <>
       <Header />
-      <StudentCard student={initialStudents[0]}/>
+      <StudentList students={students}/>
     </>
     
   );
