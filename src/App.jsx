@@ -1,5 +1,6 @@
 import './App.css'
 import Header from './components/Header'
+import SearchBar from './components/SearchBar';
 import StudentList from './components/StudentList';
 import { useState } from 'react';
 
@@ -42,10 +43,13 @@ const initialStudents = [
 ]
 function App() {
   const [students ,setStudents] = useState (initialStudents);
+  const [search , setSearch] = useState("")
+  let filteredStudents = students.filter((s)=> s.name.toLowerCase().includes(search.toLowerCase()) || s.course.toLowerCase().includes(search.toLowerCase()))
   return (
     <>
       <Header />
-      <StudentList students={students}/>
+      <SearchBar search= {search} onSearchChange={setSearch}/>
+      <StudentList students={filteredStudents}/>
     </>
     
   );
