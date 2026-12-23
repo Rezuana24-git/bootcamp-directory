@@ -1,0 +1,84 @@
+header {
+    background-color: #b97878;
+    padding: 25px 20px;
+    color: white;
+    text-align: center;
+}
+header h1 {
+    margin-bottom: 10px;
+}
+.search {
+    display: block;
+    width: 90%;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 12px 15px;
+    border: 1px solid #d9baba;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search:focus {
+    border-color: #b97878;
+    box-shadow: 0 0 5px rgba(185, 120, 120, 0.3);
+}
+.list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.card {
+    background-color: white;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(73, 51, 51, 0.08);
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(73, 51, 51, 0.13);
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+.card h2 {
+    color: #9b5d5d;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+.card p {
+    margin: 8px 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+.email {
+    overflow-wrap: anywhere;
+}
+.no-students {
+    text-align: center;
+    margin: 40px 20px;
+    color: #9b5d5d;
+}
+@media (max-width: 480px) {
+    header {
+        padding: 20px 12px;
+    }
+    header h1 {
+        font-size: 22px;
+    }
+    .list {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 18px;
+    }
+}
